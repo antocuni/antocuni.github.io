@@ -129,6 +129,7 @@ def calc(v: np.ndarray[float], k: float) -> float:
 
 ---
 
+
 ## Python-like languages
 
 - Numba, RPython, cython, pytorch JIT, mypyc, ...

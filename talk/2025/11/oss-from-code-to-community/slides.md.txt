@@ -324,6 +324,20 @@ https://github.com/qwertyquerty/pypresence/issues/65
 
 ---
 
+## Let's talk about AI
+
+- Cost of producing code is almost zero
+
+  - (producing **good** code is not)
+
+- Cost of reviewing code is still high
+
+- Maintainers' burn-out
+
+- We haven't find a good way yet
+
+---
+
 ## Overview
 
 1. Find something to work on
@@ -342,9 +356,11 @@ https://github.com/qwertyquerty/pypresence/issues/65
 
 ---
 
-## Step 0: read guideline!
+## Step 0: read guidelines!
 
 - `CONTRIBUTING.md`
+
+- Read the AI policy (if present)
 
 ---
 
@@ -355,6 +371,8 @@ https://github.com/qwertyquerty/pypresence/issues/65
 - Browse the issue tracker
 
 - Look for `good first issue` labels
+
+  - Sigh 🥲
 
 - Ask the maintainers / community
 
@@ -445,6 +463,10 @@ git push origin fix-unicode-paths
 - Reference the issue: "Fixes #1234"
 
 - Explain what you changed and why
+
+- **Disclose openly whether you use AI**
+
+  - There is no shame in that
 
 ---
 
@@ -734,9 +756,9 @@ repos:
 
 # Relying on AI is a liability
 
-- If you are not smarter than ChatGPT, why should I hire you?
+- If you are not smarter than Claude, why should I hire you?
 
-- ChatGPT: **very** good up to a certain point
+- Claude: **very** good up to a certain point
 
   - --> very good to solve your problems **now**
 

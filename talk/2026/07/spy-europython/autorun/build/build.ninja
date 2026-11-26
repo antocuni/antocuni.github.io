@@ -1,0 +1,26 @@
+cc = cc
+cflags = -fvisibility=hidden -fPIC -DSPY_TARGET_NATIVE -DSPY_DEBUG -O0 -g -Werror=implicit-function-declaration -I /home/antocuni/anaconda/spy/spy/libspy/include --std=c99 -Wfatal-errors -fdiagnostics-color=always -DSPY_GC_BDWGC
+ldflags = -lm -L /home/antocuni/anaconda/spy/spy/libspy/build/native/debug -lspy -lgc
+
+rule cc
+  command = $cc $cflags -MMD -MF $out.d -c $in -o $out
+  description = CC $out
+  depfile = $out.d
+  deps = gcc
+
+rule link
+  command = $cc $in -o $out $ldflags
+  description = LINK $out
+
+build src/add2.o: cc src/add2.c
+build src/_print.o: cc src/_print.c
+build src/_builtins.o: cc src/_builtins.c
+build src/_slice.o: cc src/_slice.c
+build src/_list.o: cc src/_list.c
+build src/_dict.o: cc src/_dict.c
+build src/_tuple.o: cc src/_tuple.c
+build src/_range.o: cc src/_range.c
+build src/_str.o: cc src/_str.c
+build src/_bytes.o: cc src/_bytes.c
+build add2: link src/add2.o src/_print.o src/_builtins.o src/_slice.o src/_list.o src/_dict.o src/_tuple.o src/_range.o src/_str.o src/_bytes.o
+default add2
